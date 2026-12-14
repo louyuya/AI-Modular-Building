@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "project": {"id": "new-kit", "units": "m", "up_axis": "Y"},
+  "control": {"source": null, "source_sha256": null, "layout_locked": true, "locked_constraints": []},
+  "tolerances": {"position_m": 0.001, "angle_deg": 0.5, "profile_m": 0.001},
+  "materials": [],
+  "modules": [],
+  "assemblies": [],
+  "evidence": {"geometry": "not_run", "assembly_mesh": "not_run", "visual": "pending_user_review", "runtime": "not_run", "engine": "not_run", "performance": "not_run"}
+}

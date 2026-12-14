@@ -1,0 +1,4 @@
+interface:
+  display_name: "建筑模块化制作与装配"
+  short_description: "先锁定建筑布局与接口，再分模块生成精修、试拼验收并推广到整座建筑"
+  default_prompt: "使用 $modular-building-workflow，按现有建筑布局建立模块库、接口规范和装配验收流程，先完成一个完整样段再推广。"

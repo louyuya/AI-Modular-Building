@@ -1,0 +1,9 @@
+{
+  "assets": [
+    {"id": "WALL_A", "name": "Wall panel", "size_xyz": [2, 3, 0.3]}
+  ],
+  "instances": [
+    {"id": "wall-01", "asset_id": "WALL_A", "kind": "wall"},
+    {"id": "wall-02", "asset_id": "WALL_A", "kind": "wall"}
+  ]
+}

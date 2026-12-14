@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="960" height="346" role="img" aria-labelledby="title desc">
+  <title id="title">Wall joint: one module, two placements</title>
+  <desc id="desc">Two panels 2 m wide and 3 m tall meet at x=2 m, where the right and left sockets have opposing normals and matching up directions.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#213349"/>
+    </pattern>
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 10L10 0" stroke="#42697a" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="346" rx="12" fill="#0f1d2a"/>
+  <rect width="960" height="346" rx="12" fill="url(#grid)"/>
+  <g font-family="monospace" font-size="17" text-anchor="middle" fill="#c2d4df">
+    <path d="M42 48H399M42 288H399M66 48V288M56 58L76 38M56 298L76 278" stroke="#82a7b9" fill="none"/>
+    <rect x="92" y="48" width="160" height="240" fill="#193d50" stroke="#a5cbda" stroke-width="2"/>
+    <rect x="252" y="48" width="160" height="240" fill="#163143" stroke="#a5cbda" stroke-width="2"/>
+    <path d="M92 288V48H252V288Z" fill="url(#hatch)"/>
+    <path d="M252 24V320" stroke="#ffce74" stroke-width="2" stroke-dasharray="6 4"/>
+    <g fill="#0f1d2a" stroke="#ffce74" stroke-width="3">
+      <circle cx="252" cy="288" r="8"/>
+      <path d="M246 288H258M252 282V294"/>
+    </g>
+    <g stroke="#78ddcf" stroke-width="3">
+      <path d="M166 265H235L225 255M235 265L225 275M166 265V212L156 222M166 212L176 222"/>
+      <path d="M338 265H269L279 255M269 265L279 275M338 265V212L328 222M338 212L348 222"/>
+    </g>
+    <text x="172" y="101" fill="#edf7fc">wall-01</text>
+    <text x="332" y="101" fill="#edf7fc">wall-02</text>
+    <text x="93" y="319">0 m</text>
+    <text x="252" y="319" fill="#ffce74">2 m</text>
+    <text x="412" y="319">4 m</text>
+    <text x="44" y="168" transform="rotate(-90 44 168)">3 m</text>
+    <path stroke="#42697a" d="M469 42V304"/>
+    <g text-anchor="start">
+      <text x="518" y="68" fill="#ffce74" letter-spacing="2">01 / SOCKET PAIR</text>
+      <text x="518" y="118" font-size="29" fill="#edf7fc" font-weight="bold">wall-end:v1</text>
+      <text x="518" y="156">wall-01.right ↔ wall-02.left</text>
+      <path d="M518 183H900" stroke="#42697a"/>
+      <text x="518" y="220">Profile</text><text x="704" y="220" fill="#edf7fc">3.0 × 0.3 m</text>
+      <text x="518" y="254">Joint</text><text x="704" y="254" fill="#edf7fc">(2, 0, 0) m</text>
+      <text x="518" y="288">Gap</text><text x="704" y="288" fill="#78ddcf">0 mm / 1 mm</text>
+    </g>
+  </g>
+</svg>

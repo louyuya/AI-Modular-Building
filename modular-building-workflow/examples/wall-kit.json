@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "project": {"id": "two-panels", "units": "m", "up_axis": "Y"},
+  "control": {"source": "control.json", "source_sha256": null},
+  "tolerances": {"position_m": 0.001, "angle_deg": 0.5, "profile_m": 0.001},
+  "materials": [{"id": "stone"}],
+  "modules": [
+    {
+      "id": "WALL_A",
+      "family": "wall",
+      "dimensions_m": [2, 3, 0.3],
+      "pivot_m": [0, 0, 0],
+      "materials": ["stone"],
+      "sockets": [
+        {
+          "id": "left",
+          "interface": "wall-end:v1",
+          "position_m": [0, 0, 0],
+          "normal": [-1, 0, 0],
+          "tangent": [0, 1, 0],
+          "profile_m": [3, 0.3]
+        },
+        {
+          "id": "right",
+          "interface": "wall-end:v1",
+          "position_m": [2, 0, 0],
+          "normal": [1, 0, 0],
+          "tangent": [0, 1, 0],
+          "profile_m": [3, 0.3]
+        }
+      ]
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "bay-test",
+      "instances": [
+        {"id": "wall-01", "module": "WALL_A", "matrix": [[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]]},
+        {"id": "wall-02", "module": "WALL_A", "matrix": [[1,0,0,2],[0,1,0,0],[0,0,1,0],[0,0,0,1]]}
+      ],
+      "connections": [
+        {
+          "a": {"instance": "wall-01", "socket": "right"},
+          "b": {"instance": "wall-02", "socket": "left"}
+        }
+      ]
+    }
+  ]
+}
